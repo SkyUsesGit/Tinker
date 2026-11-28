@@ -1,0 +1,25 @@
+/* ===== External CSS (style.css) ===== */
+
+/* Universal selector - applied to every element */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f2f2f5;
+    padding: 25px;
+}
+
+/* Element selector */
+hr {
+    border: none;
+    border-top: 2px solid #cccccc;
+    margin: 12px 0;
+}
+
+h1 {
+    letter-spacing: 1px;
+}

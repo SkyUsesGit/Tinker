@@ -1,0 +1,24 @@
+/* ===== External CSS ===== */
+/* Linked to Experiment2.html using <link rel="stylesheet" href="style.css"> */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdfdfd;
+    margin: 0;
+    padding: 20px;
+}
+
+.logo {
+    filter: drop-shadow(1px 1px 2px gray);
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}

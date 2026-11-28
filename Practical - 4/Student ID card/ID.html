@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ID CARD</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+    #profile-pic {
+        display: block;
+        margin: 0 auto;
+        border-radius: 50%;
+        border: 3px solid teal;
+        transition: transform 0.5s;
+    }
+
+    #profile-pic:hover {
+        transform: scale(1.15);
+    }
+
+    /* Class selector - Flexbox container */
+    .info-container {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        gap: 18px;
+        margin-top: 20px;
+    }
+
+    /* Class selector - Flex items */
+    .info-card {
+        flex: 1;
+        min-width: 240px;
+        background-color: #ffffff;
+        border-radius: 10px;
+        padding: 12px;
+        box-shadow: 2px 2px 6px gray;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .info-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 3px 3px 10px gray;
+    }
+
+    /* Element selector */
+    legend {
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+
+    h3 {
+        text-align: center;
+        font-weight: normal;
+    }
+
+    /* Media query for responsiveness on smaller screens */
+    @media (max-width: 650px) {
+        .info-container {
+            flex-direction: column;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Inline CSS -->
+<h1 style="text-align:center; color:navy; font-style:italic;"><u>Student ID Card</u></h1>
+
+<br><hr><br>
+
+<div style="text-align:center">
+    <img id="profile-pic" src="images.jpg" width="110">
+</div>
+
+<br><hr><br>
+
+<div class="info-container">
+<pre>
+    <fieldset class="info-card">
+        <legend style="color:red;">Personal Information</legend>
+        <h3><u>Name : ABC</u></h3>
+        <h3><u>Class : 1 C</u></h3>
+        <h3><u>Department : Btech , CSE</u></h3>
+        <h3><u>Branch : SIT , Nagpur</u></h3>
+    </fieldset>
+
+    <fieldset class="info-card">
+        <legend style="color:magenta;">Additional Information</legend>
+        <h3><u>Date Of Birth : MM/DD/YYYY</u></h3>
+        <h3><u>Phone Number : +91XXXXXXXXXX</u></h3>
+        <h3><u>Blood Group : +/- X</u></h3>
+    </fieldset>
+
+    <fieldset class="info-card">
+        <legend style="color:purple;">General Information</legend>
+        <h3><u>Address : XYZ</u></h3>
+        <h3><u>Emergency Contact : +91YYYYYYYYYY</u></h3>
+    </fieldset>
+</pre>
+</div>
+
+</body>
+</html>

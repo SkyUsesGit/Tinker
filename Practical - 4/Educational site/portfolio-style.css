@@ -1,0 +1,20 @@
+/* ===== External CSS ===== */
+/* Linked to portfoliov2.html using <link rel="stylesheet" href="portfolio-style.css"> */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7fdfd;
+    margin: 0;
+    padding: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}

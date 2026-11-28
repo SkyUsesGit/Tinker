@@ -1,0 +1,227 @@
+<!DOCTYPE>
+<html>
+<head>
+<title>My Portfolio</title>
+
+<!-- External CSS -->
+<link rel="stylesheet" href="portfolio-style.css">
+
+<!-- Internal CSS -->
+<style>
+    .header-block {
+        text-align: center;
+        padding: 15px;
+        background-color: #e6f7f7;
+        border-radius: 10px;
+        box-shadow: 2px 2px 6px lightgray;
+    }
+
+    .card {
+        border: 2px solid teal;
+        border-radius: 10px;
+        padding: 20px;
+        margin: 25px 0;
+        background-color: #ffffff;
+        box-shadow: 2px 2px 8px lightgray;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: scale(1.01);
+        box-shadow: 3px 3px 10px gray;
+    }
+
+    .card h1, .card h3 {
+        color: teal;
+    }
+
+    .skills-container {
+        display: flex;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+
+    .skills-container div {
+        flex: 1;
+        min-width: 200px;
+    }
+
+    .contact-row {
+        display: flex;
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+
+    thead {
+        background-color: teal;
+        color: white;
+    }
+
+    tbody tr:nth-child(even) {
+        background-color: #e6f7f7;
+    }
+
+    tbody tr:hover {
+        background-color: #cdeeee;
+    }
+
+    /* Media Query for smaller screens */
+    @media (max-width: 600px) {
+        .skills-container, .contact-row {
+            flex-direction: column;
+        }
+
+        .card {
+            padding: 12px;
+        }
+    }
+
+    /* Media Query for portrait orientation (phones held upright) */
+    @media (orientation: portrait) {
+        .card {
+            padding: 14px;
+        }
+    }
+
+    /* Media Query for user's dark mode preference */
+    @media (prefers-color-scheme: dark) {
+        body {
+            background-color: #1a1a1a;
+            color: white;
+        }
+
+        .card, .header-block {
+            background-color: #2a2a2a;
+        }
+
+        .card h1, .card h3 {
+            color: #4dd0d0;
+        }
+
+        table, th, td {
+            border-color: #4dd0d0;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #333333;
+        }
+
+        tbody tr:hover {
+            background-color: #444444;
+        }
+    }
+
+    /* Media Query for print mode - simplify layout when printing */
+    @media print {
+        .card {
+            box-shadow: none;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="header-block">
+<h2><b><u>AKASH KUMAR MAURYA</u></b></h2>
+<h3><b><u>COMPUTER SCIENCE STUDENT</u></b></h3>
+</div>
+
+<div class="card">
+<h1><u>About Me</u></h1>
+<p>Hi! My name is <b>Akash Kumar Maurya</b> and i am currently pursuing a <i><u>Bachelor's degree in Computer Science at <b>Symbiosis institute if technology , Nagpur</b></u></i>. I am passionate about web development and enjoy learning about new technologies.</p>
+
+<p>I am currently a <u>First year </u>student and I love solving problems , building projects and exploring how the world of internet works.</p>
+</div>
+
+<div class="card">
+<h3><u>Skills</u></h3>
+<div class="skills-container">
+<div>
+<p>Here are some of the skills I possess:</p>
+<ul type = "square">
+<li>Basic HTML </li>
+<li>Working with Python</li>
+<li>Basic C</li>
+<li>Arduino and other similar project building knowledge from scratch</li>
+<li>Basic knowledge of operating systems and computer systems</li>
+</ul>
+</div>
+<div>
+<p>Some skills which I am currently working on:</p>
+<ul type = "circle">
+<li>Advanced HTML with CSS</li>
+<li>Learning git and github</li>
+<li>App Development</li>
+<li>Usage and understanding of AI tools and GenAI</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h3><u>Hobbies</u></h3>
+<ul>
+<li>Playing Guitar</li>
+<li>Singing</li>
+<li>Canvas Painting</li>
+<li>Robotics (Making robots with microcontrollers and modules)</li>
+</ul>
+</div>
+
+<div class="card">
+<h3><u>Achievements</u></h3>
+<ul>
+<li>AIR 72 in HPE Codewars out of 14000 participants</li>
+<li>First place Winner of Robocup Western Region </li>
+<li>Winner of Robocup National level Competiotn</li>
+<li>SOF NCO & NSO Silver and Gold Meadlist Respectively</li>
+</ul>
+</div>
+
+<div class="card">
+<table border = "1">
+
+<caption><u>Education</u></caption>
+
+	<thead>
+	<tr>
+	<th>Institution Name</th>
+	<th>Type Of Education</th>
+	<th>Year</th>
+	</tr>
+	</thead>
+
+	<tbody>
+	<tr>
+	<td>The Orbis School , Pune</td>
+	<td>High School</td>
+	<td>2024</td>
+	</tr>
+
+	<tr>
+	<td>The Orbis School , Pune</td>
+	<td>Intermediate(11th and 12th)</td>
+	<td>2026</td>
+	</tr>
+
+	<tr>
+	<td>Symbiosis Institute Of Technology , Nagpur</td>
+	<td>B.Tech Computer Science </td>
+	<td>2026 - 2030</td>
+	</tr>
+
+	</tbody>
+</table>
+</div>
+
+<div class="card">
+<h3><u>Contact Me</u></h3>
+<div class="contact-row">
+<p><b>Email:</b> <u>mrelectronicsarduino@gmail.com</u></p>
+<p><b>Phone:</b> <u>+918208463110</u></p>
+<p><b>City:</b> <u>Nagpur,India</u></p>
+</div>
+</div>
+
+</body>
+</html>
